@@ -1,0 +1,1171 @@
+\documentclass[11pt]{amsart}
+\usepackage{amsmath,amssymb,amsthm,mathtools,longtable,booktabs,graphicx}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\title[Anosov observability]{Exponential observability for spectral windows on Anosov surfaces}
+
+\author{Yitzchak Shmalo}
+\thanks{Einstein Institute of Mathematics and the Rachel and Selim Benin School of Computer Science and Engineering, The Hebrew University of Jerusalem, Jerusalem, Israel. Work done while in research partnership with Axia (BRAG Research Partnership).}
+\date{December 2026}
+\begin{document}
+\begin{abstract}
+Let $M$ be a closed connected Riemannian surface with Anosov
+geodesic flow. We prove that a function spectrally supported in
+$[\lambda-D/\log\lambda,\lambda+D/\log\lambda]$ for the
+nonnegative square root of the Laplacian has at least
+$e^{-C(1+D)}$ of its $L^2$ norm in any prescribed nonempty
+open set, provided $0\leq D\leq c\log\lambda$ and $\lambda$ is
+sufficiently large. The same estimate holds for microlocal
+observation by a fixed smooth symbol nonzero somewhere on the
+unit cosphere bundle. In particular, every semiclassical measure
+of exactly supported logarithmic modes of fixed finite width
+has full support. The proof combines the resolvent estimate of
+Dyatlov, Jin and Nonnenmacher with logarithmic-time propagation
+and a weighted interpolation inequality.
+\end{abstract}
+\maketitle
+
+\section{Introduction}
+\label{sec:introduction}
+
+Let \phantomsection\label{def:surface}$(M,g)$ be a smooth compact connected Riemannian surface
+without boundary. We assume that its geodesic flow is Anosov.
+Write \phantomsection\label{def:laplace}$\Delta\geq0$ for the nonnegative Laplace--Beltrami
+operator, $B=\sqrt{\Delta}$, and\phantomsection\label{def:cosphere}
+\begin{equation}
+\label{eq:cosphere}
+S^*M=\{(x,\xi)\in T^*M:|\xi|_g=1\}.
+\end{equation}
+All unqualified norms are $L^2(M)$ norms.
+
+Building on the fractal uncertainty principle~\cite{BD18} and full-support
+theorems on constant-curvature hyperbolic surfaces~\cite{DJ,J18},
+Dyatlov, Jin and Nonnenmacher~\cite[Theorem~2]{DJN}
+established a microlocal observation estimate with a
+logarithmically amplified residual on all Anosov surfaces. Their
+result gives a uniform lower bound on the mass of eigenfunctions in
+every fixed nonempty open set and applies directly to sufficiently
+accurate quasimodes. For complementary entropic delocalization and
+dispersion bounds on negatively curved manifolds, see~\cite{A08,AR12}.
+
+We consider functions with exact spectral support.
+For \phantomsection\label{def:frequency}$\lambda>1$ put\phantomsection\label{def:window}
+\begin{equation}
+\label{eq:window}
+H=\log\lambda,\qquad h=\lambda^{-1},\qquad
+\mathcal E_{\lambda,D}
+=\operatorname{Ran}
+\mathbf1_{[\lambda-D/H,\lambda+D/H]}(B).
+\end{equation}
+The projector is defined by the spectral theorem and includes
+both endpoints.
+
+Fix a standard semiclassical pseudodifferential quantization
+\phantomsection\label{def:quantization}$\operatorname{Op}_h$ on $M$.
+
+\begin{theorem}
+\label{thm:main}
+Suppose \phantomsection\label{def:symbol}$a\in C_c^\infty(T^*M)$ and
+$a|_{S^*M}\not\equiv0$. There are constants
+\phantomsection\label{def:mainconst}$C,c>0$ and $\lambda_0>1$ such that, whenever
+\[
+\lambda\geq\lambda_0,\qquad 0\leq D\leq c\log\lambda,
+\qquad u\in\mathcal E_{\lambda,D},
+\]
+one has
+\begin{equation}
+\label{eq:main}
+\|\operatorname{Op}_{1/\lambda}(a)u\|
+\geq e^{-C(1+D)}\|u\|.
+\end{equation}
+The constants may depend on the surface, the symbol and
+the quantization.
+\end{theorem}
+
+\begin{corollary}
+\label{cor:open}
+For each nonempty open set \phantomsection\label{def:open}$\mathcal O\subset M$ there
+are constants $C,c>0$ and $\lambda_0>1$ such that, in the
+same range of $\lambda,D$,
+\begin{equation}
+\label{eq:open}
+\|u\|_{L^2(\mathcal O)}
+\geq e^{-C(1+D)}\|u\|,
+\qquad u\in\mathcal E_{\lambda,D}.
+\end{equation}
+\end{corollary}
+
+For fixed $D$, both estimates are uniform as
+$\lambda\to\infty$. Taking $D=r\log\lambda$ in
+\eqref{eq:open} gives
+\[
+\|u\|\leq e^C\lambda^{Cr}\|u\|_{L^2(\mathcal O)}
+\]
+on the fixed-radius frequency interval
+$[\lambda-r,\lambda+r]$ for \phantomsection\label{def:fixedradius}$0\leq r\leq c$.
+
+Exact logarithmic spectral localization appears in
+Eswarathasan~\cite[Definition~1.1.4]{Esw}, who studies
+entropy bounds for the resulting semiclassical measures.
+The distinction between exact spectral localization and a
+residual bound is essential. On compact hyperbolic surfaces,
+Brooks~\cite{B15} constructed logarithmic-scale quasimodes
+carrying a positive proportion of their mass on a given
+closed geodesic. For a hyperbolic closed orbit and a
+sufficiently large width constant, Eswarathasan and
+Nonnenmacher~\cite[Proposition~1.5]{EN} constructed
+logarithmic quasimodes whose semiclassical measure is
+supported on that orbit.
+
+Indeed, exact membership in $\mathcal E_{\lambda,D}$ implies
+\begin{equation}
+\label{eq:residual}
+\frac{H}{h}\|(h^2\Delta-1)u\|
+\leq\left(2D+\frac{hD^2}{H}\right)\|u\|.
+\end{equation}
+Direct absorption of this term in the estimate of
+\cite{DJN} requires $D$ to be sufficiently small.
+Theorem~\ref{thm:main} permits arbitrary fixed finite $D$
+and a growing range of $D$.
+
+Recent related estimates include the stationary inequality
+of Wu, Zhang and Zhou~\cite[Theorem~2.3]{WZZ} on compact
+hyperbolic surfaces with a potential, and the spectral
+projection estimates of Zhang~\cite[Theorem~1.3]{Zhang}
+for manifolds with Anosov geodesic flow. The former includes
+a logarithmic residual term. The latter concerns upper
+bounds from $L^2$ to $L^q$.
+
+The argument below first obtains a positive time average
+by a resolvent inequality in Section~\ref{sec:average}.
+In Section~\ref{sec:positive} we represent observations
+at short logarithmic times using a single coherent-state
+transform. A weighted interpolation argument in
+Section~\ref{sec:interpolation} recovers observation
+at time zero; its constants depend on the spectral radius
+of a rescaled generator and are independent of the number
+of eigenfrequencies in the window. Sections~\ref{sec:proof}
+and~\ref{sec:consequences} complete the proofs of
+Theorem~\ref{thm:main}, Corollary~\ref{cor:open}, and
+Corollary~\ref{cor:support}. Section~\ref{sec:example}
+analyzes an exact circle model illustrating the
+exponential interpolation loss, Section~\ref{sec:numerics}
+summarizes deterministic numerical checks and illustrations,
+and Section~\ref{sec:open} records open problems arising from
+the proof.
+
+\section{A uniform time average}
+\label{sec:average}
+
+Write \phantomsection\label{def:subspace}$\mathcal E=\mathcal E_{\lambda,D}$. Initially
+assume $0\leq D\leq H$ and put\phantomsection\label{def:generator}
+\begin{equation}
+\label{eq:generator}
+L=H(B-\lambda),\qquad U(t)=e^{-itL},\qquad
+A=\operatorname{Op}_h(a).
+\end{equation}
+The space $\mathcal E$ is finite dimensional and invariant
+under $U(t)$. The spectral theorem gives
+\begin{equation}
+\label{eq:bandwidth}
+\|L|_{\mathcal E}\|\leq D.
+\end{equation}
+
+Multiplication of $a$ by a fixed positive constant changes
+only the constants in the theorem. We assume throughout
+the proof that $\|a\|_\infty\leq1$.
+
+\begin{lemma}
+\label{lem:resolvent}
+There is \phantomsection\label{def:resolvent}$K\geq1$, independent of $\lambda,D,x$, such that
+for all sufficiently large $\lambda$,
+\begin{equation}
+\label{eq:resolvent}
+\|v\|\leq K\bigl(\|Av\|+\|(L-x)v\|\bigr)
+\end{equation}
+for every $v\in\mathcal E$ and $x\in\mathbb R$.
+\end{lemma}
+
+\begin{proof}
+In our Laplacian convention, \cite[Theorem~2,
+equation~(1.2)]{DJN} gives, with \phantomsection\label{def:djnconst}constant $C_a>0$ and parameter $k>0$,
+\begin{equation}
+\label{eq:DJN}
+\|v\|\leq C_a\|\operatorname{Op}_k(a)v\|
++C_a\frac{\log(1/k)}{k}\|(k^2\Delta-1)v\|
+\end{equation}
+for all sufficiently small $k>0$ and $v\in H^2(M)$.
+
+First suppose $|x|\leq2H$. \phantomsection\label{def:shiftedfreq}Define
+\[
+\nu_x=\lambda+x/H,\qquad k_x=\nu_x^{-1}.
+\]
+Uniformly in this range,
+\[
+k_x/h=1+O(h),\qquad
+\log(1/k_x)=H+O(h).
+\]
+On $\mathcal E$ one has the exact factorization
+\begin{equation}
+\label{eq:factor}
+k_x^2\Delta-1=\frac{k_x}{H}(k_xB+1)(L-x).
+\end{equation}
+Every eigenfrequency \phantomsection\label{def:eigenfreq}$\mu$ in $\mathcal E$ satisfies
+$|\mu-\lambda|\leq1$. Thus $|k_x\mu+1|\leq3$ for
+sufficiently large $\lambda$, and
+\[
+\frac{\log(1/k_x)}{k_x}\|(k_x^2\Delta-1)v\|
+\leq4\|(L-x)v\|.
+\]
+
+For completeness, changing the momentum variable in a
+local quantization at parameter $k_x$ rewrites its
+oscillatory integral at parameter $h$ with momentum
+argument $(k_x/h)\xi$. The resulting symbol differs
+from $a$ by $O(h)$ in every fixed symbol seminorm.
+The compact support of $a$ and semiclassical boundedness
+give
+\begin{equation}
+\label{eq:changeparameter}
+\|\operatorname{Op}_{k_x}(a)-A\|_{L^2\to L^2}=O(h).
+\end{equation}
+The same conclusion holds under a change of standard
+quantization since its effect on a fixed smooth symbol
+is $O(h)$.
+
+Applying \eqref{eq:DJN} with $k=k_x$ and absorbing the
+$O(h)\|v\|$ term proves \eqref{eq:resolvent} in this
+range.
+
+For $|x|>2H$, \eqref{eq:bandwidth} gives
+\[
+\|(L-x)v\|\geq(|x|-D)\|v\|\geq H\|v\|.
+\]
+This proves the remaining case when $H\geq1$.
+\end{proof}
+
+\begin{lemma}
+\label{lem:average}
+There are constants \phantomsection\label{def:average}$T\geq1$ and $\epsilon>0$ independent
+of $\lambda,D$ such that
+\begin{equation}
+\label{eq:average}
+\frac1{2T}\int_{-T}^{T}\|AU(t)u\|^2\,dt
+\geq\epsilon\|u\|^2
+\end{equation}
+for every $u\in\mathcal E$ and all sufficiently large
+$\lambda$.
+\end{lemma}
+
+\begin{proof}
+We give the Fourier argument explicitly. For the general
+relation between resolvent conditions and observation
+of unitary groups see Miller~\cite{Miller}.
+
+Normalize $\|u\|=1$ and choose a nonzero real function
+\phantomsection\label{def:bump}$\chi\in C_c^\infty((-1,1))$. \phantomsection\label{def:localizedz}Set
+\[
+z(t)=\chi(t/T)U(t)u.
+\]
+Use the unitary Fourier transform with kernel $e^{itx}$,
+under which $i\partial_t$ becomes multiplication by $x$.
+
+Since $\widehat z(x)\in\mathcal E$, squaring
+\eqref{eq:resolvent}, integrating and applying
+Plancherel gives
+\[
+\int_{\mathbb R}\|z\|^2\,dt
+\leq2K^2\int_{\mathbb R}\|Az\|^2\,dt
++2K^2\int_{\mathbb R}\|(i\partial_t-L)z\|^2\,dt.
+\]
+The last integrand is the squared norm of
+$iT^{-1}\chi'(t/T)U(t)u$. Consequently
+\[
+T\|\chi\|_2^2
+\leq2K^2\|\chi\|_\infty^2
+\int_{-T}^{T}\|AU(t)u\|^2\,dt
++\frac{2K^2}{T}\|\chi'\|_2^2.
+\]
+Choose $T$ so that
+\[
+T^2\geq4K^2\frac{\|\chi'\|_2^2}{\|\chi\|_2^2}.
+\]
+Then \eqref{eq:average} holds with
+\[
+\epsilon=\frac{\|\chi\|_2^2}
+{8K^2\|\chi\|_\infty^2}.
+\]
+Homogeneity removes the normalization.
+\end{proof}
+
+\section{A common positive representation}
+\label{sec:positive}
+
+\begin{lemma}
+\label{lem:positive}
+There exist \phantomsection\label{def:propagation}$b,\tau>0$, measure spaces
+$(\Omega_h,\eta_h)$, linear isometries
+\[
+V_h:L^2(M)\longrightarrow L^2(\Omega_h,\eta_h)
+\]
+and measurable functions $0\leq w_h(s,\omega)\leq1$
+such that, uniformly for $0\leq s\leq b$ and
+$v\in\mathcal E$,
+\begin{equation}
+\label{eq:positive}
+\left|\|AU(s)v\|^2-
+\int_{\Omega_h}w_h(s,\omega)|V_hv(\omega)|^2
+\,d\eta_h(\omega)\right|
+\leq C h^\tau\|v\|^2.
+\end{equation}
+The isometry $V_h$ is independent of $s$.
+\end{lemma}
+
+\begin{proof}
+Choose \phantomsection\label{def:energycutoff}$\theta\in C_c^\infty((1/16,16))$ with
+$0\leq\theta\leq1$ and $\theta=1$ near $1$.
+Put\phantomsection\label{def:localizedobjects}
+\[
+A'=A\theta(h^2\Delta),\qquad
+a'=a\theta(|\xi|_g^2).
+\]
+The cutoff acts identically on $\mathcal E$ for small $h$.
+Functional calculus and the product rule give
+\begin{equation}
+\label{eq:cutoff}
+(A')^*A'=\operatorname{Op}_h(|a'|^2)+O_{L^2\to L^2}(h).
+\end{equation}
+
+Let \phantomsection\label{def:cutoffmultiplier}$P=\psi_P(h^2\Delta)$, with $\psi_P$ as in
+\cite[equations~(2.33)--(2.34)]{DJN}, equal to
+$\sqrt y$ on $[1/16,16]$. On $\mathcal E$,
+\[
+U(s)=e^{isH\lambda}e^{-isHP/h}.
+\]
+The scalar factor disappears from squared norms.
+
+Let \phantomsection\label{def:flow}$\varphi_t$ denote the Hamiltonian flow generated by
+$|\xi|_g$ away from the zero section. The symbol $|a'|^2$
+is supported where $1/4<|\xi|_g<4$. Apply
+\cite[Lemma~2.5]{DJN} with \phantomsection\label{def:deltaparam}$\delta=1/16$ and choose
+$0<b<\delta/\Lambda_1$, where \phantomsection\label{def:expansionrate}$\Lambda_1$ is the expansion
+constant in \cite[equation~(2.38)]{DJN}.
+
+With\phantomsection\label{def:transport}
+\begin{equation}
+\label{eq:transport}
+f_s=|a'|^2\circ\varphi_{sH},
+\end{equation}
+we obtain, uniformly for $0\leq s\leq b$,
+\begin{equation}
+\label{eq:egorov}
+\|AU(s)v\|^2
+=\langle\operatorname{Op}_h(f_s)v,v\rangle
++O(h^{\tau_1})\|v\|^2
+\end{equation}
+for some \phantomsection\label{def:egorovtau}$\tau_1>0$. Moreover, $0\leq f_s\leq1$ and,
+with \phantomsection\label{def:rhoexp}$\rho=1/8$ and \phantomsection\label{def:symconst}derivative constants $C_\alpha$,
+\begin{equation}
+\label{eq:symbolest}
+|\partial^\alpha f_s|\leq C_\alpha h^{-\rho|\alpha|}.
+\end{equation}
+
+We describe the positive quantization explicitly.
+Choose finitely many real functions \phantomsection\label{def:chartcutoff}$\chi_j$, each
+supported compactly inside a coordinate chart, satisfying
+$\sum_j\chi_j^2=1$. Identify $\chi_jv$ unitarily with
+its Euclidean half-density coefficient \phantomsection\label{def:chartcoefficient}$v_j$ and extend
+it by zero.
+
+In dimension \phantomsection\label{def:dim}$d=2$ use the \phantomsection\label{def:coherentstate}normalized coherent states
+\[
+g_{q,\xi}(y)=(\pi h)^{-d/4}
+\exp\left(-\frac{|y-q|^2}{2h}
++\frac{i\xi\cdot(y-q)}h\right).
+\]
+Taking the scalar product linear in the first variable,
+define\phantomsection\label{def:transform}
+\begin{equation}
+\label{eq:transform}
+(V_hv)(j,q,\xi)=\langle v_j,g_{q,\xi}\rangle.
+\end{equation}
+The space \phantomsection\label{def:phasespace}$\Omega_h$ is the disjoint union of the chart
+phase spaces, with measure
+$d\eta_h=(2\pi h)^{-d}\,dq\,d\xi$ on each component.
+Plancherel in $\xi$ and integration in $q$ give
+\[
+\|V_hv\|_2^2=\sum_j\|v_j\|_2^2=\|v\|^2.
+\]
+
+In chart $j$ multiply the coordinate expression of $f_s$
+by a smooth base cutoff between zero and one, equal to
+one near $\operatorname{supp}\chi_j$, and extend by zero.
+Denote the resulting symbol by \phantomsection\label{def:weight}$w_h(s,j,q,\xi)$.
+
+For a Euclidean symbol \phantomsection\label{def:euclsymbol}$w$, the operator with quadratic
+form
+\[
+(2\pi h)^{-d}\int w(q,\xi)
+|\langle v,g_{q,\xi}\rangle|^2\,dq\,d\xi
+\]
+has Weyl symbol \phantomsection\label{def:gaussianaverage}$G_h*w$, where, for \phantomsection\label{def:phasespacez}$z\in\mathbb R^{2d}$,
+\[
+G_h(z)=(\pi h)^{-d}e^{-|z|^2/h}.
+\]
+To verify this identity, multiply the two coherent-state
+factors in the integral kernel. The product of their real
+Gaussian factors is
+\[
+(\pi h)^{-d/2}
+\exp\left(-\frac{|(y+y')/2-q|^2}{h}
+-\frac{|y-y'|^2}{4h}\right).
+\]
+Fourier inversion in the difference variable $y-y'$
+gives the stated convolution.
+
+The Gaussian $G_h$ has integral one, vanishing first
+moments and coordinate second moments $h/2$. Taylor's
+formula and \eqref{eq:symbolest} imply
+\[
+\|\partial^\alpha(G_h*w-w)\|_\infty
+\leq C_\alpha h^{1-2\rho-\rho|\alpha|}.
+\]
+The semiclassical boundedness estimate
+\cite[Theorem~4.23(ii)]{Zw} therefore bounds the operator
+error by $O(h^{1-2\rho})$.
+
+One can use the chartwise Weyl quantization with the
+cutoffs $\chi_j$ on both sides as the quantization in
+\eqref{eq:egorov}. In this quantization the preceding
+calculation applies directly in every chart. For any
+other standard quantization the difference is
+$O(h^{1-2\rho})$ by the symbol calculus with
+$\rho<1/2$ and the identity $\sum_j\chi_j^2=1$.
+The auxiliary base cutoffs are identically one on
+neighbourhoods of the localized supports.
+
+Summing the finitely many chart estimates and using
+\eqref{eq:egorov} proves \eqref{eq:positive} with
+$\tau=\min(\tau_1,1-2\rho)>0$.
+\end{proof}
+
+\section{Weighted interpolation}
+\label{sec:interpolation}
+
+We prove an interpolation inequality in which the
+observation weights may depend on time and on the fiber.
+Polynomial propagation of smallness also enters the
+quantitative Logvinenko--Sereda argument of
+Kovrijkine~\cite{Kov}. We give the finite-dimensional
+argument required here.
+
+\begin{lemma}
+\label{lem:interpolation}
+Let \phantomsection\label{def:abstractspace}$\mathcal F$ be a finite-dimensional complex Hilbert
+space, $L=L^*$ on $\mathcal F$, $\|L\|\leq D$, and
+$V:\mathcal F\to L^2(\Omega,\eta)$ a linear isometry.
+Suppose $\|u\|=1$ and \phantomsection\label{def:observationweight}$0\leq w(s,\omega)\leq1$ is
+measurable. For $b>0$ define\phantomsection\label{def:observation}
+\begin{equation}
+\label{eq:Q}
+F(y)=Ve^{iyL}u,\qquad
+Q(t)=\frac1b\int_0^b\int_\Omega
+w(s,\omega)|F(s-t,\omega)|^2\,d\eta\,ds.
+\end{equation}
+If $T\geq1$, \phantomsection\label{def:averagelower}$p>0$ and
+\[
+\frac1{2T}\int_{-T}^T Q(t)\,dt\geq p,
+\]
+then
+\begin{equation}
+\label{eq:interpolation}
+Q(0)\geq e^{-C(1+D)}
+\end{equation}
+for a constant $C$ depending only on $b,T,p$.
+\end{lemma}
+
+\begin{proof}
+Put \phantomsection\label{def:timeinterval}$J=[-T,b+T]$ and $R=b+2T$. Since $L$ has a finite
+orthonormal eigenbasis, we may choose representatives of
+$F$ smooth in $y$ on almost every fiber. For all $y$
+and integers $n\geq0$,
+\begin{equation}
+\label{eq:derivatives}
+\|F(y)\|_2=1,\qquad
+\|F^{(n)}(y)\|_2\leq D^n
+\quad(n\geq1).
+\end{equation}
+
+\phantomsection\label{def:fiberavg}Define
+\[
+m(\omega)=\frac1b\int_0^b w(s,\omega)\,ds,\qquad
+q(\omega)=\frac1b\int_0^b
+w(s,\omega)|F(s,\omega)|^2\,ds.
+\]
+Set \phantomsection\label{def:chosenfibres}$\alpha=pT/(2R)$ and
+$G=\{\omega:m(\omega)\geq\alpha\}$.
+
+For each $s\in[0,b]$ the interval $[s-T,s+T]$
+lies in $J$. Tonelli's theorem bounds the contribution
+of $G^c$ to the assumed average by
+\[
+\frac{\alpha}{2T}\int_J\|F(y)\|_2^2\,dy
+=\frac{\alpha R}{2T}=\frac p4.
+\]
+Writing \phantomsection\label{def:fibersup}$M(\omega)=\sup_{y\in J}|F(y,\omega)|$, we
+therefore obtain
+\begin{equation}
+\label{eq:goodmass}
+\|\mathbf1_G M\|_2\geq\sqrt{3p/4}.
+\end{equation}
+
+Fix \phantomsection\label{def:taylorterms}$n\geq1$. Let $P_{n-1}$ be the Taylor polynomial
+of $F$ at zero of degree $n-1$ on each fiber.
+The integral remainder formula and Cauchy--Schwarz give
+\[
+\sup_{y\in J}|F(y,\omega)-P_{n-1}(y,\omega)|
+\leq E_n(\omega),
+\]
+where\phantomsection\label{def:remainder}
+\[
+E_n(\omega)=
+\frac{R^{n-1/2}}{(n-1)!\sqrt{2n-1}}
+\left(\int_J|F^{(n)}(z,\omega)|^2\,dz\right)^{1/2}.
+\]
+Integration over $\omega$ and \eqref{eq:derivatives}
+yield
+\begin{equation}
+\label{eq:remainder}
+\|E_n\|_2
+\leq\frac{(RD)^n}{(n-1)!\sqrt{2n-1}}
+\leq n\left(\frac{eRD}{n}\right)^n.
+\end{equation}
+
+For $\omega\in G$ \phantomsection\label{def:goodtimes}consider
+\[
+S_\omega=\{s\in[0,b]:
+|F(s,\omega)|^2\leq2q(\omega)/m(\omega)\}.
+\]
+Markov's inequality for the measure $w(s,\omega)\,ds$
+shows that $S_\omega$ has weighted measure at least
+$bm(\omega)/2$. The same assertion for $q(\omega)=0$
+follows from the weighted zero set.
+Since $w\leq1$, the ordinary length of $S_\omega$
+is at least $b\alpha/2$.
+
+Choose $n$ points \phantomsection\label{def:interpnodes}$x_1<\cdots<x_n$ in $S_\omega$
+with mutual separation at least
+$\ell=b\alpha/(8n)$. Successive selection is possible
+because fewer than $n$ intervals of radius $\ell$
+have total length less than $b\alpha/4$.
+At these points
+\[
+|P_{n-1}(x_j,\omega)|
+\leq\sqrt{2q(\omega)/\alpha}+E_n(\omega).
+\]
+For $y\in J$, Lagrange interpolation and the ordered
+spacing imply
+\begin{align*}
+|P_{n-1}(y,\omega)|
+&\leq
+\left(\sqrt{2q(\omega)/\alpha}+E_n(\omega)\right)
+\left(\frac R\ell\right)^{n-1}
+\sum_{j=1}^n\frac1{(j-1)!(n-j)!}\\
+&=
+\left(\sqrt{2q(\omega)/\alpha}+E_n(\omega)\right)
+\frac{(2R/\ell)^{n-1}}{(n-1)!}\\
+&\leq K_1^n
+\left(\sqrt{2q(\omega)/\alpha}+E_n(\omega)\right)
+\end{align*}
+for some \phantomsection\label{def:interpolationconstant}$K_1\geq2$ depending only on $b,T,\alpha$.
+The last inequality follows from
+$r!\geq(r/e)^r$ for $r\geq1$, with $n=1$ treated
+directly.
+
+The resulting bound contains no chosen interpolation
+points, so no measurable selection is required.
+Taking $L^2$ norms on $G$, and using
+\eqref{eq:goodmass} and \eqref{eq:remainder}, gives
+\begin{equation}
+\label{eq:master}
+\sqrt{3p/4}
+\leq K_1^n\sqrt{2Q(0)/\alpha}
++(1+K_1^n)n\left(\frac{eRD}{n}\right)^n.
+\end{equation}
+
+Choose $n=\lceil A_0(1+D)\rceil$ with a fixed
+\phantomsection\label{def:degreeconst}$A_0$ sufficiently large that $K_1eR/A_0\leq1/4$
+and $2n4^{-n}\leq\sqrt{3p/4}/2$ for all
+$n\geq A_0$.
+The second term on the right of \eqref{eq:master}
+is at most $\sqrt{3p/4}/2$. Hence
+\[
+Q(0)\geq\frac{3p\alpha}{32}K_1^{-2n}
+\geq e^{-C(1+D)}.
+\]
+For $D=0$ the derivative remainder vanishes and the
+same argument applies.
+\end{proof}
+
+\section{Proof of the observation estimates}
+\label{sec:proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+The zero vector requires no argument. Normalize
+$\|u\|=1$ and use the isometry and weights of
+Lemma~\ref{lem:positive}. Set
+\[
+F(y)=V_he^{iyL}u,\qquad
+Q(t)=\frac1b\int_0^b\int_{\Omega_h}
+w_h(s,\omega)|F(s-t,\omega)|^2\,d\eta_h\,ds.
+\]
+
+In \eqref{eq:positive} take $v=U(t-s)u$.
+The vector belongs to $\mathcal E$, has norm one and
+satisfies
+\[
+U(s)v=U(t)u,\qquad V_hv=F(s-t).
+\]
+\phantomsection\label{def:proofconst}Consequently
+\begin{equation}
+\label{eq:comparison}
+|Q(t)-\|AU(t)u\|^2|\leq C_2h^\tau
+\end{equation}
+uniformly in $t\in\mathbb R$.
+
+Only the time $s$ in \eqref{eq:positive} is restricted
+by the propagation theorem. The variable $t$ enters
+through an invariant spectral subspace.
+
+By Lemma~\ref{lem:average}, for sufficiently small $h$,
+\[
+\frac1{2T}\int_{-T}^T Q(t)\,dt\geq\epsilon/2.
+\]
+Apply Lemma~\ref{lem:interpolation} with $p=\epsilon/2$.
+Equation \eqref{eq:comparison} at zero gives
+\begin{equation}
+\label{eq:absorption}
+\|Au\|^2\geq e^{-C_1(1+D)}-C_2h^\tau.
+\end{equation}
+
+Choose $0<c\leq1$ with $C_1c<\tau/2$.
+If $D\leq cH$, then
+\[
+e^{-C_1(1+D)}\geq e^{-C_1}h^{C_1c},
+\qquad
+C_2h^\tau e^{C_1(1+D)}
+\leq C_2e^{C_1}h^{\tau-C_1c}.
+\]
+The last quantity tends to zero uniformly in the
+permitted range. Thus
+\[
+\|Au\|^2\geq\tfrac12e^{-C_1(1+D)}
+\]
+for small $h$. Taking square roots, restoring the
+original symbol normalization and enlarging $C$ proves
+\eqref{eq:main}.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{cor:open}]
+Choose \phantomsection\label{def:spatialf}$f\in C_c^\infty(\mathcal O)$ with
+$0\leq f\leq1$ and $f\not\equiv0$. With the cutoff
+of Lemma~\ref{lem:positive}, \phantomsection\label{def:spatialcutoff}put
+\[
+a_{\mathcal O}(x,\xi)=f(x)\theta(|\xi|_g^2).
+\]
+Its restriction to $S^*M$ is nonzero. Functional
+calculus and composition give
+\[
+\operatorname{Op}_h(a_{\mathcal O})
+=f\theta(h^2\Delta)+O_{L^2\to L^2}(h).
+\]
+Since $\theta(h^2\Delta)u=u$ on $\mathcal E$,
+Theorem~\ref{thm:main} implies
+\[
+\|u\|_{L^2(\mathcal O)}
+\geq\|fu\|
+\geq\bigl(e^{-C(1+D)}-C'h\bigr)\|u\|.
+\]
+Decrease $c$ so that $Cc<1$. The error is then
+absorbed uniformly for $D\leq cH$. Increasing $C$
+proves the assertion.
+\end{proof}
+
+\section{Consequences and limitations}
+\label{sec:consequences}
+
+\begin{corollary}
+\label{cor:support}
+Let \phantomsection\label{def:frequencysequence}$\lambda_j\to\infty$, $h_j=\lambda_j^{-1}$,
+and let \phantomsection\label{def:normalizedstates}$u_j\in\mathcal E_{\lambda_j,D}$ be normalized
+for a fixed finite $D\geq0$. Every associated
+semiclassical measure \phantomsection\label{def:measure}$\mu$ satisfies
+\[
+\operatorname{supp}\mu=S^*M.
+\]
+\end{corollary}
+
+\begin{proof}
+Along a subsequence defining $\mu$ one has
+\[
+\langle\operatorname{Op}_{h_j}(a)u_j,u_j\rangle
+\longrightarrow\int_{T^*M}a\,d\mu
+\]
+for every fixed compactly supported smooth symbol $a$.
+For each smooth energy cutoff equal to one near $1$,
+the corresponding spectral multiplier fixes $u_j$ for
+all sufficiently large $j$. Functional calculus,
+with cutoffs supported in successively smaller
+neighbourhoods of $1$, shows that $\mu$ is a
+probability measure supported on $S^*M$.
+
+Let \phantomsection\label{def:opensupport}$\mathcal U$ be a nonempty relatively open subset
+of $S^*M$. Choose $a\in C_c^\infty(T^*M)$ with
+$a|_{S^*M}\not\equiv0$ and
+$\operatorname{supp}(a|_{S^*M})\subset\mathcal U$.
+By the product calculus and Theorem~\ref{thm:main},
+\[
+\int|a|^2\,d\mu
+=\lim_j\|\operatorname{Op}_{h_j}(a)u_j\|^2
+\geq e^{-2C(1+D)}>0,
+\]
+where $C$ is the constant of Theorem~\ref{thm:main} for this symbol.
+Thus $\mu(\mathcal U)>0$.
+\end{proof}
+
+For the energy normalization $h^2\Delta/2$ at energy
+$1/2$, exact support in
+\phantomsection\label{def:energyeps}$[1/2-\varepsilon h/H,1/2+\varepsilon h/H]$
+implies
+\[
+|\mu-h^{-1}|
+=\frac{|h^2\mu^2-1|}{h(h\mu+1)}
+\leq\frac{2\varepsilon}{H}
+\]
+for each participating eigenfrequency $\mu$.
+Corollary~\ref{cor:support} therefore applies to these
+logarithmic modes for each fixed $\varepsilon$.
+
+Full support permits a singular component on a closed
+orbit. It does not imply equidistribution. If $D$ grows
+with $\lambda$, the bound in \eqref{eq:main} may tend
+to zero.
+
+\begin{remark}
+\label{rem:residual}
+A residual bound alone cannot replace the exact
+spectral projector in Theorem~\ref{thm:main} for
+arbitrary fixed width constants. On a compact
+hyperbolic surface, fix a closed geodesic \phantomsection\label{def:geodesic}$\gamma$ and
+choose $C_\gamma>\pi\lambda_\gamma$, where $\lambda_\gamma$ is the
+expansion rate of $\gamma$ for the Hamiltonian flow of
+$|\xi|_g^2$. Apply
+\cite[Proposition~1.5]{EN} to $h^2\Delta$ with
+$E_h=E_0=1$. The resulting normalized quasimodes have
+residual $O(h/|\log h|)$ and semiclassical measure
+concentrated on that orbit. Their mass tends to zero
+in an open set whose closure misses the orbit.
+
+The spectral theorem identifies the squared residual
+with a second moment of the spectral distribution.
+Control of that moment allows spectral tails.
+\end{remark}
+
+\section{An exact interpolation example}
+\label{sec:example}
+
+The following example illustrates the possible
+exponential loss in Lemma~\ref{lem:interpolation}.
+
+Let \phantomsection\label{def:fourierspace}$\mathcal F_n$ be the span of $e^{ikx}$,
+$0\leq k\leq n$, in
+$L^2(\mathbb R/2\pi\mathbb Z,dx/(2\pi))$.
+Use \phantomsection\label{def:examplegen}$L=-i\partial_x$ on this space and let \phantomsection\label{def:inclusionmap}$V$
+be the inclusion. Define\phantomsection\label{def:examplemode}
+\begin{equation}
+\label{eq:example}
+u_n(x)=\frac{(1-e^{ix})^n}{\sqrt{\binom{2n}{n}}},
+\qquad
+w(s,x)=\mathbf1_{\{\cos(x+s)\geq0\}}.
+\end{equation}
+The binomial identity
+$\sum_{j=0}^n\binom nj^2=\binom{2n}n$
+gives $\|u_n\|=1$.
+
+With $b=T=\pi$, translation invariance gives\phantomsection\label{def:exampleobservation}
+\[
+Q_n(t)=\frac1{2\pi}
+\int_{-\pi/2}^{\pi/2}|u_n(y-t)|^2\,dy.
+\]
+The two semicircles are complementary up to endpoints.
+Therefore
+\[
+Q_n(t)+Q_n(t+\pi)=1,\qquad
+\frac1{2\pi}\int_{-\pi}^{\pi}Q_n(t)\,dt=\frac12.
+\]
+At time zero, $|1-e^{iy}|^2\leq2$ on the observed
+semicircle. Since
+$\binom{2n}{n}\geq4^n/(2n+1)$,
+\begin{equation}
+\label{eq:examplebound}
+Q_n(0)\leq\frac{2^{n-1}}{\binom{2n}{n}}
+\leq\frac{2n+1}{2^{n+1}}.
+\end{equation}
+Thus a positive time average is compatible with
+exponentially small observation at zero even for a
+fixed weight and a common isometry.
+
+The values also admit two exact evaluations. Fourier
+expansion gives
+\begin{equation}
+\label{eq:fourierexample}
+Q_n(0)=\frac12+
+\frac{2}{\pi\binom{2n}{n}}
+\sum_{k=1}^n
+\frac{(-1)^k}{k}\binom{2n}{n-k}\sin(k\pi/2).
+\end{equation}
+Alternatively, put
+\phantomsection\label{def:sineintegral}$I_n=\int_0^{\pi/4}\sin^{2n}v\,dv$.
+Integration by parts gives
+\[
+I_n=\frac{2n-1}{2n}I_{n-1}-\frac{2^{-n}}{2n}.
+\]
+Using
+$Q_n(0)=2\,4^n I_n/(\pi\binom{2n}{n})$
+and $I_0=\pi/4$ yields
+\begin{equation}
+\label{eq:recurrence}
+Q_0(0)=\frac12,\qquad
+Q_n(0)=Q_{n-1}(0)-
+\frac{2^n}{\pi n\binom{2n}{n}}.
+\end{equation}
+In particular,
+\[
+Q_1(0)=\frac12-\frac1\pi,\qquad
+Q_2(0)=\frac12-\frac4{3\pi},\qquad
+Q_3(0)=\frac12-\frac{22}{15\pi}.
+\]
+
+This example concerns the abstract interpolation
+inequality. Its geometry is independent of the
+Anosov hypothesis in Theorem~\ref{thm:main}.
+
+\section{Deterministic numerical verification and illustrations}
+\label{sec:numerics}
+
+To verify the algebraic, analytic, and interpolation steps of the proof
+on explicit finite models, the standalone deterministic script
+\texttt{code/\allowbreak verify\_\allowbreak and\_\allowbreak plot.py}
+runs five assertion-checked test suites (recording all outputs in
+\texttt{data/\allowbreak verification\_\allowbreak summary.json} and
+producing Figures~\ref{fig:circle} and~\ref{fig:scales}):
+\begin{enumerate}[nosep]
+\item \emph{Shifted-frequency factorization (Lemma~\ref{lem:resolvent}).}
+Across $135$ recentering triples $(\lambda,D,x)$ spanning
+$\lambda\in\{10^2,10^4,10^6\}$, $D/H\in\{0,0.25,0.5,0.75,1\}$, and
+$x/H\in\{0,\pm 0.5,\pm 1,\pm 2,\pm 3\}$, the factorization
+\eqref{eq:factor} holds to maximum error $3.89\times 10^{-16}$, the
+multiplier ratio in the $|x|\leq 2H$ regime stays at most
+$2.0217\leq 4$, and $|L-x|/H\geq 2.0000\geq 1$ holds for $|x|>2H$.
+\item \emph{Plancherel time-averaging bound (Lemma~\ref{lem:average}).}
+Using the explicit smooth bump $\chi(t)=\exp(-1/(1-t^2))$ on $(-1,1)$
+and $24$ test instances (three finite-dimensional unitary groups
+$U(t)=e^{-itL}$ of dimensions $m\in\{4,8,12\}$ with verified resolvent
+constants $K$, each tested on eight random normalized vectors),
+Gauss--Legendre quadrature confirms \eqref{eq:average} in every trial
+(minimum ratio of the time average to $\epsilon$ equal to $10.099$).
+\item \emph{Coherent-state Gaussian smoothing rate (Lemma~\ref{lem:positive}).}
+Evaluating the two-dimensional convolution $G_h*w$ for exotic symbols
+$w$ satisfying \eqref{eq:symbolest} (cross-checked against $60$-point Gauss--Hermite
+quadrature to error $1.67\times 10^{-16}$) over
+$h\in[10^{-6},10^{-1}]$ recovers the exact power-law scaling
+$\|G_h*w-w\|_\infty=O(h^{1-2\rho})$ with fitted log--log slopes
+$1.0000$ at $\rho=0$, $0.7506$ at $\rho=1/8$ (matching Lemma~\ref{lem:positive}),
+and $0.4993$ at $\rho=1/4$ (Figure~\ref{fig:scales}(a)).
+\item \emph{Weighted fiberwise interpolation (Lemma~\ref{lem:interpolation}).}
+Across $60$ random finite-dimensional embeddings $V$ and
+time- and fiber-dependent weights $0\leq w(s,\omega)\leq 1$, every trial
+satisfies the good-fiber mass bound \eqref{eq:goodmass} and the Taylor
+remainder estimate \eqref{eq:remainder} (maximum ratio of $\|E_6\|_2$
+to the right-hand side of \eqref{eq:remainder} equal to $0.9384$).
+\item \emph{Exact circle interpolation example (Section~\ref{sec:example}).}
+For all $0\leq n\leq 40$, exact rational arithmetic in the recurrence
+\eqref{eq:recurrence} agrees with the Fourier series
+\eqref{eq:fourierexample} to error $3.89\times 10^{-16}$ and with
+$256$-point Gauss--Legendre quadrature to error $1.61\times 10^{-15}$,
+confirms $Q_n(t)+Q_n(t+\pi)=1$ to $1.53\times 10^{-14}$, and verifies
+both upper bounds in \eqref{eq:examplebound} through
+$Q_{40}(0)\approx 7.94\times 10^{-14}$ (Figure~\ref{fig:circle}(a)--(b)).
+\end{enumerate}
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\textwidth]{figures/fig1_circle_interpolation_loss.pdf}
+\caption{\textbf{Exact circle interpolation profiles and exponential decay at time zero (Section~\ref{sec:example}).} (a)~Observed semicircle mass $Q_n(t)$ for $n\in\{1,2,4,8,16\}$, illustrating complementary symmetry $Q_n(t)+Q_n(t+\pi)=1$ with fixed mean $1/2$ alongside the deepening minimum at $t=0$. (b)~Exact values $Q_n(0)$ for $0\leq n\leq 35$ from \eqref{eq:fourierexample} and \eqref{eq:recurrence}, compared with the binomial and simple exponential upper bounds of \eqref{eq:examplebound}.}
+\label{fig:circle}
+\end{figure}
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\textwidth]{figures/fig2_window_observability_scales.pdf}
+\caption{\textbf{Coherent-state smoothing rate and spectral-window observability regimes (Lemma~\ref{lem:positive}, Theorem~\ref{thm:main}, and Corollary~\ref{cor:support}).} (a)~Log--log scaling of $\|G_h*w-w\|_\infty$ versus $h=\lambda^{-1}$ confirming the $O(h^{1-2\rho})$ smoothing bound with slope $3/4$ at $\rho=1/8$. (b)~Schematic comparison of the direct small-$D$ absorption strip, the fixed-width full-support regime of Corollary~\ref{cor:support}, the growing-width exponential observability cone $0\leq D\leq c\log\lambda$ of Theorem~\ref{thm:main}, and the residual-quasimode scarring regime of Remark~\ref{rem:residual}.}
+\label{fig:scales}
+\end{figure}
+
+\section{Open problems}
+\label{sec:open}
+
+The following questions indicate where the proof method above stops and what would be needed to go further.
+\begin{enumerate}[nosep]
+\item \emph{Observability beyond the linear cone $D\leq c\log\lambda$.}
+Theorem~\ref{thm:main} covers spectral radius $D/\log\lambda\leq c$, with $C_1c<\tau/2$ in \eqref{eq:absorption} because Lemma~\ref{lem:positive} controls coherent-state propagation only up to $b<\delta/\Lambda_1$ with error $O(h^\tau)$. On a compact hyperbolic surface and for any larger fixed radius $r$, projecting the quasimodes of Remark~\ref{rem:residual} onto the spectral window shows that no lower bound independent of $\lambda$ can hold when $\mathcal O$ misses the closed geodesic. Does a polynomial lower bound $\|u\|_{L^2(\mathcal O)}\geq C^{-1}\lambda^{-\kappa}\|u\|$ hold, with some \phantomsection\label{def:openexponent}exponent $\kappa=\kappa(r)$, on $[\lambda-r,\lambda+r]$ for every $r>0$, and for which $c$ does \eqref{eq:main} remain valid for $D\leq c\log\lambda$?
+\item \emph{Higher-dimensional Anosov manifolds ($d\geq 3$).}
+The coherent-state representation in Lemma~\ref{lem:positive} and the weighted interpolation in Lemma~\ref{lem:interpolation} extend directly to arbitrary dimension $d$. The proof restricts to surfaces only through the Dyatlov--Jin--Nonnenmacher resolvent inequality \eqref{eq:DJN} used in Lemma~\ref{lem:resolvent}. Does the exact-window observability estimate \eqref{eq:main} hold on closed negatively curved or Anosov manifolds of dimension $d\geq 3$?
+\item \emph{Entropy at fixed width.}
+On a compact hyperbolic surface, Eswarathasan~\cite{Esw} proves that the semiclassical measures of logarithmic modes of small width have positive Kolmogorov--Sinai entropy. Let $\mu$ be a semiclassical measure of normalized modes in $\mathcal E_{\lambda,D}$. Is the entropy of $\mu$ positive for every fixed $D\geq0$, and what is its sharp lower bound as a function of $D$? Full support, as in Corollary~\ref{cor:support}, does not give positive entropy, and Lemma~\ref{lem:interpolation} tracks only $L^2$ mass rather than the entropies of dynamical partitions.
+\item \emph{Small observation sets.}
+Let $\mathcal O$ be a disc of radius \phantomsection\label{def:discradius}$\sigma$. The constant $C$ of Corollary~\ref{cor:open} depends on $\sigma$ through the constant $C_a$ of \eqref{eq:DJN}, and the proof does not track this dependence. For fixed $D$, is there an exponent $\kappa$ independent of $\sigma$ such that $\|u\|_{L^2(\mathcal O)}\geq\sigma^{\kappa}\|u\|$ for all small $\sigma$, all $\lambda\geq\lambda_0(\sigma,D)$ and all $u\in\mathcal E_{\lambda,D}$?
+\end{enumerate}
+
+\section*{Data and Code Availability}
+{\sloppy
+Reference verification logs (\texttt{data/\allowbreak verified\_\allowbreak refs\_\allowbreak full.json}), the standalone deterministic verification and figure-generation script (\texttt{code/\allowbreak verify\_\allowbreak and\_\allowbreak plot.py}), and machine-readable outputs (\texttt{data/\allowbreak verification\_\allowbreak summary.json}) are available at the public repository \url{https://github.com/yspennstate/exponential-observability-anosov-surfaces}, and a description of the Math Brain method is at \url{https://github.com/yspennstate/math-brain-public}.
+\par}
+
+\section*{Acknowledgments}
+{\sloppy
+This research was carried out within the Math Brain program~\cite{MathBrainRepo,MathBrainPaper} and the Brain framework~\cite{BrainFramework}, a multi-agent research environment built and run with Claude, Codex, and Gemini agents, together with the public Math Brain Atlas (\url{https://yspennstate.github.io/math-brain/}).
+\par}
+
+\clearpage
+\section*{Funding}
+{\emergencystretch=1em
+The research presented in this paper was supported by the European Research Council (ERC) under the European Union's Horizon Europe research and innovation program (grant agreement No.~101041711). It was also supported by Convex Nexus Capital, by the Israel Science Foundation (grant 4101/25), and by Axia through the BRAG Research Partnership. Computational resources were provided in part by Google Cloud through its education credits program (credit 530550103). The use of Claude in this work was supported by Anthropic through its AI for Science program.
+\par}
+
+\section*{Declaration of Competing Interest}
+The author holds equity in Convex Nexus Capital and has a management role at Convex Nexus Capital. Convex Nexus Capital is included in the funding declaration above.
+
+\section*{\large Declaration of generative AI use}
+{\sloppy
+This work was carried out within a program studying AI-assisted mathematical discovery and proof auditing using Math Brain~\cite{MathBrainRepo,MathBrainPaper} and the Brain framework~\cite{BrainFramework}. The author set the research direction, chose the project priorities, and oversaw the research workflow.
+
+OpenAI Codex agents (OpenAI, Codex CLI, \mbox{\texttt{gpt-6.3-astra}}, \mbox{December~2026}) reconstructed the proofs of Theorem~\ref{thm:main}, Corollaries~\ref{cor:open} and~\ref{cor:support}, and the supporting lemmas, performed an independent non-author proof audit, and drafted the manuscript. A Gemini agent (Google, Antigravity, \mbox{\texttt{gemini-4-neon-xhigh}}, \mbox{December~2026}) independently checked every proof step and the citations. It checked the bibliographic records and searched for prior and later work through Crossref, OpenAlex, and arXiv queries. It also wrote and executed the standalone deterministic verification script (\texttt{code/\allowbreak verify\_\allowbreak and\_\allowbreak plot.py}) producing Figures~\ref{fig:circle} and~\ref{fig:scales}, and prepared the revised LaTeX manuscript and linked symbol table. Claude agents (Anthropic, Claude Code, \mbox{\texttt{claude-sonnet-5-6}}, \mbox{\texttt{claude-opus-5-6}} and \mbox{\texttt{claude-sonnet-5-5}}, \mbox{December~2026}) read the manuscript, checked the proofs and cited statements by hand, and revised parts of the text, including the open problems. No interactive theorem prover was used, and no person checked the proofs line by line. The author takes full responsibility for the content.
+\par}
+
+\clearpage
+{\raggedright
+\begin{thebibliography}{99}
+\normalsize
+
+\bibitem{A08}
+N.~Anantharaman,
+\emph{Entropy and the localization of eigenfunctions},
+Annals of Mathematics (2) \textbf{168} (2008), no.~2, 435--475.
+\url{https://doi.org/10.4007/annals.2008.168.435}
+
+\bibitem{AR12}
+N.~Anantharaman and G.~Rivi\`ere,
+\emph{Dispersion and controllability for the Schr\"odinger equation on negatively curved manifolds},
+Analysis \& PDE \textbf{5} (2012), no.~2, 313--338.
+\url{https://doi.org/10.2140/apde.2012.5.313}
+
+\bibitem{BD18}
+J.~Bourgain and S.~Dyatlov,
+\emph{Spectral gaps without the pressure condition},
+Annals of Mathematics (2) \textbf{187} (2018), no.~3, 825--867.
+\url{https://doi.org/10.4007/annals.2018.187.3.5}
+
+\bibitem{B15}
+S.~Brooks,
+\emph{Logarithmic-scale quasimodes that do not equidistribute},
+International Mathematics Research Notices (2015).
+\url{https://doi.org/10.1093/imrn/rnv050}
+
+\bibitem{DJ}
+S.~Dyatlov and L.~Jin,
+\emph{Semiclassical measures on hyperbolic surfaces have full support},
+Acta Mathematica \textbf{220} (2018), no.~2, 297--339.
+\url{https://doi.org/10.4310/ACTA.2018.v220.n2.a3}
+
+\bibitem{DJN}
+S.~Dyatlov, L.~Jin and S.~Nonnenmacher,
+\emph{Control of eigenfunctions on surfaces of variable curvature},
+Journal of the American Mathematical Society \textbf{35} (2022), no.~2, 361--465 (arXiv:1906.08923).
+\url{https://doi.org/10.1090/jams/979}
+
+\bibitem{Esw}
+S.~Eswarathasan,
+\emph{Entropy of logarithmic modes},
+Communications in Mathematical Physics \textbf{406} (2025), no.~12, paper no.~294 (arXiv:2102.13528).
+\url{https://doi.org/10.1007/s00220-025-05467-3}
+
+\bibitem{EN}
+S.~Eswarathasan and S.~Nonnenmacher,
+\emph{Strong scarring of logarithmic quasimodes},
+Annales de l'Institut Fourier (Grenoble) \textbf{67} (2017), no.~6, 2307--2347.
+\url{https://doi.org/10.5802/aif.3137}
+
+\bibitem{J18}
+L.~Jin,
+\emph{Control for Schr\"odinger equation on hyperbolic surfaces},
+Mathematical Research Letters \textbf{25} (2018), no.~6, 1865--1877.
+\url{https://doi.org/10.4310/MRL.2018.v25.n6.a8}
+
+\bibitem{Kov}
+O.~Kovrijkine,
+\emph{Some results related to the Logvinenko--Sereda theorem},
+Proceedings of the American Mathematical Society \textbf{129} (2001), no.~10, 3037--3047 (arXiv:math/0012186).
+\url{https://doi.org/10.1090/S0002-9939-01-05926-3}
+
+\bibitem{Miller}
+L.~Miller,
+\emph{Resolvent conditions for the control of unitary groups and their approximations},
+Journal of Spectral Theory \textbf{2} (2012), no.~1, 1--55.
+\url{https://doi.org/10.4171/JST/20}
+
+\bibitem{WZZ}
+J.~Wu, T.~Zhang and R.~Zhou,
+\emph{Robust observability for Schr\"odinger equations with singular potentials on 2D compact hyperbolic surfaces},
+arXiv preprint arXiv:2610.34287 (2026).
+\url{https://arxiv.org/abs/2610.34287}
+
+\bibitem{Zhang}
+C.~Zhang,
+\emph{Sharp logarithmic improvements for spectral projections},
+arXiv preprint arXiv:2612.01971 (2026).
+\url{https://arxiv.org/abs/2612.01971}
+
+\bibitem{Zw}
+M.~Zworski,
+\emph{Semiclassical Analysis},
+Graduate Studies in Mathematics, vol.~138,
+American Mathematical Society, Providence, RI, 2012.
+\url{https://doi.org/10.1090/gsm/138}
+
+\bibitem{BrainFramework}
+Y.~Shmalo,
+\emph{Brain Framework: description of the method}, 2026.
+\mbox{\url{https://github.com/yspennstate/brain-framework-public}}
+
+\bibitem{MathBrainRepo}
+Y.~Shmalo,
+\emph{Math Brain: description of the method}, 2026.
+\mbox{\url{https://github.com/yspennstate/math-brain-public}}
+
+\bibitem{MathBrainPaper}
+Y.~Shmalo,
+\emph{Math Brain: shared, auditable memory for multi-agent mathematical research},
+Zenodo, November 2026.
+\mbox{\url{https://doi.org/10.5281/zenodo.24156239}}
+
+\end{thebibliography}
+}
+
+\clearpage
+\section*{Table of notation}
+\label{sec:notation}
+
+\begingroup
+\small
+\renewcommand{\arraystretch}{1.28}
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}p{0.20\linewidth}>{\raggedright\arraybackslash}p{0.52\linewidth}cc@{}}
+\toprule
+Symbol & Meaning & Section & Page\\
+\midrule
+\endfirsthead
+\toprule
+Symbol & Meaning & Section & Page\\
+\midrule
+\endhead
+\midrule
+\endfoot
+\bottomrule
+\endlastfoot
+$(M,g)$ & Closed connected Riemannian surface with Anosov geodesic flow & \mbox{\hyperref[sec:introduction]{\ref*{sec:introduction}}} & \mbox{\hyperref[def:surface]{p.~\pageref*{def:surface}}}\\
+$\Delta,B$ & Nonnegative Laplace--Beltrami operator and its nonnegative square root & \mbox{\hyperref[sec:introduction]{\ref*{sec:introduction}}} & \mbox{\hyperref[def:laplace]{p.~\pageref*{def:laplace}}}\\
+$S^*M$ & Unit cosphere bundle of the surface & \mbox{\hyperref[sec:introduction]{\ref*{sec:introduction}}} & \mbox{\hyperref[def:cosphere]{p.~\pageref*{def:cosphere}}}\\
+$\lambda,h,H$ & Central frequency, its reciprocal, and its natural logarithm & \mbox{\hyperref[sec:introduction]{\ref*{sec:introduction}}} & \mbox{\hyperref[def:frequency]{p.~\pageref*{def:frequency}}}\\
+$D,\mathcal E_{\lambda,D}$ & Rescaled spectral radius and exact spectral subspace with frequency radius $D/H$ & \mbox{\hyperref[sec:introduction]{\ref*{sec:introduction}}} & \mbox{\hyperref[def:window]{p.~\pageref*{def:window}}}\\
+$\operatorname{Op}_h$ & Fixed semiclassical pseudodifferential quantization & \mbox{\hyperref[sec:introduction]{\ref*{sec:introduction}}} & \mbox{\hyperref[def:quantization]{p.~\pageref*{def:quantization}}}\\
+$a$ & Smooth compactly supported observation symbol & \mbox{\hyperref[sec:introduction]{\ref*{sec:introduction}}} & \mbox{\hyperref[def:symbol]{p.~\pageref*{def:symbol}}}\\
+$C,c,\lambda_0$ & Positive constants and frequency threshold in Theorem~\ref*{thm:main} & \mbox{\hyperref[sec:introduction]{\ref*{sec:introduction}}} & \mbox{\hyperref[def:mainconst]{p.~\pageref*{def:mainconst}}}\\
+$\mathcal O$ & Nonempty open observation set in the surface & \mbox{\hyperref[sec:introduction]{\ref*{sec:introduction}}} & \mbox{\hyperref[def:open]{p.~\pageref*{def:open}}}\\
+$r$ & Fixed-radius frequency parameter ($D=r\log\lambda$) & \mbox{\hyperref[sec:introduction]{\ref*{sec:introduction}}} & \mbox{\hyperref[def:fixedradius]{p.~\pageref*{def:fixedradius}}}\\
+$\mathcal E$ & Abbreviation for the exact spectral subspace $\mathcal E_{\lambda,D}$ & \mbox{\hyperref[sec:average]{\ref*{sec:average}}} & \mbox{\hyperref[def:subspace]{p.~\pageref*{def:subspace}}}\\
+$A,L,U(t)$ & Observation operator, rescaled generator, and associated unitary group & \mbox{\hyperref[sec:average]{\ref*{sec:average}}} & \mbox{\hyperref[def:generator]{p.~\pageref*{def:generator}}}\\
+$K$ & Uniform constant in the resolvent estimate & \mbox{\hyperref[sec:average]{\ref*{sec:average}}} & \mbox{\hyperref[def:resolvent]{p.~\pageref*{def:resolvent}}}\\
+$C_a,k$ & Constant and semiclassical parameter in the cited estimate \eqref{eq:DJN} & \mbox{\hyperref[sec:average]{\ref*{sec:average}}} & \mbox{\hyperref[def:djnconst]{p.~\pageref*{def:djnconst}}}\\
+$\nu_x,k_x$ & Shifted central frequency $\lambda+x/H$ and its reciprocal $\nu_x^{-1}$ & \mbox{\hyperref[sec:average]{\ref*{sec:average}}} & \mbox{\hyperref[def:shiftedfreq]{p.~\pageref*{def:shiftedfreq}}}\\
+$\mu$ & Participating eigenfrequency of $B=\sqrt{\Delta}$ in $\mathcal E$ & \mbox{\hyperref[sec:average]{\ref*{sec:average}}} & \mbox{\hyperref[def:eigenfreq]{p.~\pageref*{def:eigenfreq}}}\\
+$T,\epsilon$ & Averaging half-length and positive lower bound for the mean squared observation & \mbox{\hyperref[sec:average]{\ref*{sec:average}}} & \mbox{\hyperref[def:average]{p.~\pageref*{def:average}}}\\
+$\chi$ & Smooth compactly supported bump function on $(-1,1)$ & \mbox{\hyperref[sec:average]{\ref*{sec:average}}} & \mbox{\hyperref[def:bump]{p.~\pageref*{def:bump}}}\\
+$z(t)$ & Time-localized evolution $\chi(t/T)U(t)u$ in Lemma~\ref*{lem:average} & \mbox{\hyperref[sec:average]{\ref*{sec:average}}} & \mbox{\hyperref[def:localizedz]{p.~\pageref*{def:localizedz}}}\\
+$b,\tau$ & Short propagation interval length and exponent in the approximation error & \mbox{\hyperref[sec:positive]{\ref*{sec:positive}}} & \mbox{\hyperref[def:propagation]{p.~\pageref*{def:propagation}}}\\
+$\theta$ & Smooth energy cutoff supported in $(1/16,16)$ equal to one near $1$ & \mbox{\hyperref[sec:positive]{\ref*{sec:positive}}} & \mbox{\hyperref[def:energycutoff]{p.~\pageref*{def:energycutoff}}}\\
+$A',a'$ & Operator and symbol after spectral localization & \mbox{\hyperref[sec:positive]{\ref*{sec:positive}}} & \mbox{\hyperref[def:localizedobjects]{p.~\pageref*{def:localizedobjects}}}\\
+$P,\psi_P$ & Spectral cutoff operator and its multiplier & \mbox{\hyperref[sec:positive]{\ref*{sec:positive}}} & \mbox{\hyperref[def:cutoffmultiplier]{p.~\pageref*{def:cutoffmultiplier}}}\\
+$\varphi_t$ & Hamiltonian flow generated by the covector norm & \mbox{\hyperref[sec:positive]{\ref*{sec:positive}}} & \mbox{\hyperref[def:flow]{p.~\pageref*{def:flow}}}\\
+$\delta$ & Small propagation parameter ($\delta=1/16$) in Lemma~\ref*{lem:positive} & \mbox{\hyperref[sec:positive]{\ref*{sec:positive}}} & \mbox{\hyperref[def:deltaparam]{p.~\pageref*{def:deltaparam}}}\\
+$\Lambda_1$ & Expansion constant for the flow in the cited estimate & \mbox{\hyperref[sec:positive]{\ref*{sec:positive}}} & \mbox{\hyperref[def:expansionrate]{p.~\pageref*{def:expansionrate}}}\\
+$f_s$ & Squared modulus of the cutoff symbol transported by the flow & \mbox{\hyperref[sec:positive]{\ref*{sec:positive}}} & \mbox{\hyperref[def:transport]{p.~\pageref*{def:transport}}}\\
+$\tau_1$ & Egorov remainder exponent in \eqref{eq:egorov} & \mbox{\hyperref[sec:positive]{\ref*{sec:positive}}} & \mbox{\hyperref[def:egorovtau]{p.~\pageref*{def:egorovtau}}}\\
+$\rho$ & Symbol derivative-growth exponent ($\rho=1/8$) & \mbox{\hyperref[sec:positive]{\ref*{sec:positive}}} & \mbox{\hyperref[def:rhoexp]{p.~\pageref*{def:rhoexp}}}\\
+$C_\alpha$ & Derivative constants in the symbol estimate \eqref{eq:symbolest} & \mbox{\hyperref[sec:positive]{\ref*{sec:positive}}} & \mbox{\hyperref[def:symconst]{p.~\pageref*{def:symconst}}}\\
+$\chi_j$ & Smooth chart cutoffs satisfying $\sum_j\chi_j^2=1$ & \mbox{\hyperref[sec:positive]{\ref*{sec:positive}}} & \mbox{\hyperref[def:chartcutoff]{p.~\pageref*{def:chartcutoff}}}\\
+$v_j$ & Local coefficient of the half-density in chart $j$ & \mbox{\hyperref[sec:positive]{\ref*{sec:positive}}} & \mbox{\hyperref[def:chartcoefficient]{p.~\pageref*{def:chartcoefficient}}}\\
+$d$ & Dimension of the surface ($d=2$) & \mbox{\hyperref[sec:positive]{\ref*{sec:positive}}} & \mbox{\hyperref[def:dim]{p.~\pageref*{def:dim}}}\\
+$g_{q,\xi}$ & Normalized coherent state with center and frequency parameters & \mbox{\hyperref[sec:positive]{\ref*{sec:positive}}} & \mbox{\hyperref[def:coherentstate]{p.~\pageref*{def:coherentstate}}}\\
+$V_h$ & Common coherent-state isometry & \mbox{\hyperref[sec:positive]{\ref*{sec:positive}}} & \mbox{\hyperref[def:transform]{p.~\pageref*{def:transform}}}\\
+$\Omega_h,\eta_h$ & Disjoint union of chart phase spaces and its measure & \mbox{\hyperref[sec:positive]{\ref*{sec:positive}}} & \mbox{\hyperref[def:phasespace]{p.~\pageref*{def:phasespace}}}\\
+$w_h$ & Chartwise observation weight obtained from the transported symbol & \mbox{\hyperref[sec:positive]{\ref*{sec:positive}}} & \mbox{\hyperref[def:weight]{p.~\pageref*{def:weight}}}\\
+$w$ & Euclidean symbol in the coherent-state Weyl convolution & \mbox{\hyperref[sec:positive]{\ref*{sec:positive}}} & \mbox{\hyperref[def:euclsymbol]{p.~\pageref*{def:euclsymbol}}}\\
+$G_h,z$ & Gaussian convolution kernel and Euclidean phase-space variable $z\in\mathbb R^{2d}$ & \mbox{\hyperref[sec:positive]{\ref*{sec:positive}}} & \mbox{\hyperref[def:gaussianaverage]{p.~\pageref*{def:gaussianaverage}}}\\
+$\mathcal F,L,V$ & Finite-dimensional Hilbert space, bounded self-adjoint operator, and isometric embedding & \mbox{\hyperref[sec:interpolation]{\ref*{sec:interpolation}}} & \mbox{\hyperref[def:abstractspace]{p.~\pageref*{def:abstractspace}}}\\
+$\Omega,\eta$ & Measure space and its measure in the observation lemma (abstract form) & \mbox{\hyperref[sec:interpolation]{\ref*{sec:interpolation}}} & \mbox{\hyperref[def:abstractspace]{p.~\pageref*{def:abstractspace}}}\\
+$w$ & Measurable observation weight between zero and one & \mbox{\hyperref[sec:interpolation]{\ref*{sec:interpolation}}} & \mbox{\hyperref[def:observationweight]{p.~\pageref*{def:observationweight}}}\\
+$F,Q$ & Evolution represented by the isometry and its weighted squared observation & \mbox{\hyperref[sec:interpolation]{\ref*{sec:interpolation}}} & \mbox{\hyperref[def:observation]{p.~\pageref*{def:observation}}}\\
+$p$ & Lower bound for the time average of the observation & \mbox{\hyperref[sec:interpolation]{\ref*{sec:interpolation}}} & \mbox{\hyperref[def:averagelower]{p.~\pageref*{def:averagelower}}}\\
+$J,R$ & Interpolation interval and its length & \mbox{\hyperref[sec:interpolation]{\ref*{sec:interpolation}}} & \mbox{\hyperref[def:timeinterval]{p.~\pageref*{def:timeinterval}}}\\
+$m(\omega),q(\omega)$ & Fiberwise average weight and weighted time-zero observation & \mbox{\hyperref[sec:interpolation]{\ref*{sec:interpolation}}} & \mbox{\hyperref[def:fiberavg]{p.~\pageref*{def:fiberavg}}}\\
+$\alpha,G$ & Threshold and corresponding set of selected fibers & \mbox{\hyperref[sec:interpolation]{\ref*{sec:interpolation}}} & \mbox{\hyperref[def:chosenfibres]{p.~\pageref*{def:chosenfibres}}}\\
+$M(\omega)$ & Fiberwise supremum $\sup_{y\in J}|F(y,\omega)|$ & \mbox{\hyperref[sec:interpolation]{\ref*{sec:interpolation}}} & \mbox{\hyperref[def:fibersup]{p.~\pageref*{def:fibersup}}}\\
+$n,P_{n-1}$ & Number of terms and Taylor polynomial on each fiber & \mbox{\hyperref[sec:interpolation]{\ref*{sec:interpolation}}} & \mbox{\hyperref[def:taylorterms]{p.~\pageref*{def:taylorterms}}}\\
+$E_n$ & Fiberwise bound for the Taylor remainder of degree $n-1$ & \mbox{\hyperref[sec:interpolation]{\ref*{sec:interpolation}}} & \mbox{\hyperref[def:remainder]{p.~\pageref*{def:remainder}}}\\
+$S_\omega$ & Good-time subset on fiber $\omega\in G$ & \mbox{\hyperref[sec:interpolation]{\ref*{sec:interpolation}}} & \mbox{\hyperref[def:goodtimes]{p.~\pageref*{def:goodtimes}}}\\
+$x_j,\ell$ & Separated interpolation points in $S_\omega$ and spacing $\ell=b\alpha/(8n)$ & \mbox{\hyperref[sec:interpolation]{\ref*{sec:interpolation}}} & \mbox{\hyperref[def:interpnodes]{p.~\pageref*{def:interpnodes}}}\\
+$K_1$ & Constant in the polynomial interpolation bound & \mbox{\hyperref[sec:interpolation]{\ref*{sec:interpolation}}} & \mbox{\hyperref[def:interpolationconstant]{p.~\pageref*{def:interpolationconstant}}}\\
+$A_0$ & Linear-degree constant in $n=\lceil A_0(1+D)\rceil$ & \mbox{\hyperref[sec:interpolation]{\ref*{sec:interpolation}}} & \mbox{\hyperref[def:degreeconst]{p.~\pageref*{def:degreeconst}}}\\
+$C_1,C_2$ & Exponential and approximation constants in \eqref{eq:comparison}--\eqref{eq:absorption} & \mbox{\hyperref[sec:proof]{\ref*{sec:proof}}} & \mbox{\hyperref[def:proofconst]{p.~\pageref*{def:proofconst}}}\\
+$f$ & Smooth compactly supported spatial cutoff in $\mathcal O$ & \mbox{\hyperref[sec:proof]{\ref*{sec:proof}}} & \mbox{\hyperref[def:spatialf]{p.~\pageref*{def:spatialf}}}\\
+$a_{\mathcal O}$ & Symbol obtained from the spatial cutoff in the open set & \mbox{\hyperref[sec:proof]{\ref*{sec:proof}}} & \mbox{\hyperref[def:spatialcutoff]{p.~\pageref*{def:spatialcutoff}}}\\
+$\lambda_j,h_j$ & Frequencies tending to infinity and their reciprocals & \mbox{\hyperref[sec:consequences]{\ref*{sec:consequences}}} & \mbox{\hyperref[def:frequencysequence]{p.~\pageref*{def:frequencysequence}}}\\
+$u_j$ & Normalized elements of the spectral subspaces & \mbox{\hyperref[sec:consequences]{\ref*{sec:consequences}}} & \mbox{\hyperref[def:normalizedstates]{p.~\pageref*{def:normalizedstates}}}\\
+$\mu$ & Semiclassical measure associated with a normalized sequence of modes & \mbox{\hyperref[sec:consequences]{\ref*{sec:consequences}}} & \mbox{\hyperref[def:measure]{p.~\pageref*{def:measure}}}\\
+$\mathcal U$ & Relatively open set used to test support & \mbox{\hyperref[sec:consequences]{\ref*{sec:consequences}}} & \mbox{\hyperref[def:opensupport]{p.~\pageref*{def:opensupport}}}\\
+$\varepsilon$ & Half-width parameter for logarithmic modes in the $h^2\Delta/2$ normalization & \mbox{\hyperref[sec:consequences]{\ref*{sec:consequences}}} & \mbox{\hyperref[def:energyeps]{p.~\pageref*{def:energyeps}}}\\
+$\gamma,C_\gamma,\lambda_\gamma,E_h,E_0$ & Closed geodesic, quasimode constant, expansion rate for the Hamiltonian flow of $|\xi|_g^2$, and energy parameters in Remark~\ref*{rem:residual} & \mbox{\hyperref[sec:consequences]{\ref*{sec:consequences}}} & \mbox{\hyperref[def:geodesic]{p.~\pageref*{def:geodesic}}}\\
+$\mathcal F_n$ & Space spanned by the first nonnegative Fourier modes through frequency $n$ & \mbox{\hyperref[sec:example]{\ref*{sec:example}}} & \mbox{\hyperref[def:fourierspace]{p.~\pageref*{def:fourierspace}}}\\
+$L$ & Differentiation generator $-i\partial_x$ on $\mathcal F_n$ in the circle example & \mbox{\hyperref[sec:example]{\ref*{sec:example}}} & \mbox{\hyperref[def:examplegen]{p.~\pageref*{def:examplegen}}}\\
+$V$ & Inclusion map in the circle example & \mbox{\hyperref[sec:example]{\ref*{sec:example}}} & \mbox{\hyperref[def:inclusionmap]{p.~\pageref*{def:inclusionmap}}}\\
+$u_n$ & Normalized trigonometric polynomial in the circle example & \mbox{\hyperref[sec:example]{\ref*{sec:example}}} & \mbox{\hyperref[def:examplemode]{p.~\pageref*{def:examplemode}}}\\
+$Q_n$ & Squared observation on the translated semicircle in the circle example & \mbox{\hyperref[sec:example]{\ref*{sec:example}}} & \mbox{\hyperref[def:exampleobservation]{p.~\pageref*{def:exampleobservation}}}\\
+$I_n$ & Integral of the even power of sine up to $\pi/4$ & \mbox{\hyperref[sec:example]{\ref*{sec:example}}} & \mbox{\hyperref[def:sineintegral]{p.~\pageref*{def:sineintegral}}}\\
+$\kappa$ & Exponent in the polynomial lower bounds asked for in the open problems & \mbox{\hyperref[sec:open]{\ref*{sec:open}}} & \mbox{\hyperref[def:openexponent]{p.~\pageref*{def:openexponent}}}\\
+$\sigma$ & Radius of the observation disc in the last open problem & \mbox{\hyperref[sec:open]{\ref*{sec:open}}} & \mbox{\hyperref[def:discradius]{p.~\pageref*{def:discradius}}}\\
+\end{longtable}
+\endgroup
+\end{document}

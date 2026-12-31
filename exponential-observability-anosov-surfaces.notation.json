@@ -1,0 +1,622 @@
+{
+  "labels": {
+    "def:abstractspace": [
+      "4.1",
+      "6",
+      "section*.41"
+    ],
+    "def:average": [
+      "2.2",
+      "4",
+      "section*.17"
+    ],
+    "def:averagelower": [
+      "4.1",
+      "7",
+      "section*.44"
+    ],
+    "def:bump": [
+      "2",
+      "4",
+      "section*.18"
+    ],
+    "def:chartcoefficient": [
+      "3",
+      "5",
+      "section*.32"
+    ],
+    "def:chartcutoff": [
+      "3",
+      "5",
+      "section*.31"
+    ],
+    "def:chosenfibres": [
+      "4",
+      "7",
+      "section*.47"
+    ],
+    "def:coherentstate": [
+      "3",
+      "5",
+      "section*.34"
+    ],
+    "def:cosphere": [
+      "1",
+      "1",
+      "section*.3"
+    ],
+    "def:cutoffmultiplier": [
+      "3",
+      "5",
+      "section*.23"
+    ],
+    "def:degreeconst": [
+      "4",
+      "8",
+      "section*.54"
+    ],
+    "def:deltaparam": [
+      "3",
+      "5",
+      "section*.25"
+    ],
+    "def:dim": [
+      "3",
+      "5",
+      "section*.33"
+    ],
+    "def:discradius": [
+      "4",
+      "14",
+      "section*.71"
+    ],
+    "def:djnconst": [
+      "2",
+      "3",
+      "section*.14"
+    ],
+    "def:egorovtau": [
+      "3",
+      "5",
+      "section*.28"
+    ],
+    "def:eigenfreq": [
+      "2",
+      "3",
+      "section*.16"
+    ],
+    "def:energycutoff": [
+      "3",
+      "5",
+      "section*.21"
+    ],
+    "def:energyeps": [
+      "6",
+      "10",
+      "section*.62"
+    ],
+    "def:euclsymbol": [
+      "3",
+      "6",
+      "section*.38"
+    ],
+    "def:examplegen": [
+      "7",
+      "10",
+      "section*.65"
+    ],
+    "def:examplemode": [
+      "7",
+      "10",
+      "section*.67"
+    ],
+    "def:exampleobservation": [
+      "7",
+      "10",
+      "section*.68"
+    ],
+    "def:expansionrate": [
+      "3",
+      "5",
+      "section*.26"
+    ],
+    "def:fiberavg": [
+      "4",
+      "7",
+      "section*.46"
+    ],
+    "def:fibersup": [
+      "4",
+      "7",
+      "section*.48"
+    ],
+    "def:fixedradius": [
+      "1",
+      "2",
+      "section*.10"
+    ],
+    "def:flow": [
+      "3",
+      "5",
+      "section*.24"
+    ],
+    "def:fourierspace": [
+      "7",
+      "10",
+      "section*.64"
+    ],
+    "def:frequency": [
+      "1",
+      "1",
+      "section*.4"
+    ],
+    "def:frequencysequence": [
+      "6.1",
+      "9",
+      "section*.58"
+    ],
+    "def:gaussianaverage": [
+      "3",
+      "6",
+      "section*.39"
+    ],
+    "def:generator": [
+      "2",
+      "3",
+      "section*.12"
+    ],
+    "def:geodesic": [
+      "6.2",
+      "10",
+      "section*.63"
+    ],
+    "def:goodtimes": [
+      "4",
+      "7",
+      "section*.51"
+    ],
+    "def:inclusionmap": [
+      "7",
+      "10",
+      "section*.66"
+    ],
+    "def:interpnodes": [
+      "4",
+      "8",
+      "section*.52"
+    ],
+    "def:interpolationconstant": [
+      "4",
+      "8",
+      "section*.53"
+    ],
+    "def:laplace": [
+      "1",
+      "1",
+      "section*.2"
+    ],
+    "def:localizedobjects": [
+      "3",
+      "5",
+      "section*.22"
+    ],
+    "def:localizedz": [
+      "2",
+      "4",
+      "section*.19"
+    ],
+    "def:mainconst": [
+      "1.1",
+      "2",
+      "section*.8"
+    ],
+    "def:measure": [
+      "6.1",
+      "9",
+      "section*.60"
+    ],
+    "def:normalizedstates": [
+      "6.1",
+      "9",
+      "section*.59"
+    ],
+    "def:observation": [
+      "4.1",
+      "6",
+      "section*.43"
+    ],
+    "def:observationweight": [
+      "4.1",
+      "6",
+      "section*.42"
+    ],
+    "def:open": [
+      "1.2",
+      "2",
+      "section*.9"
+    ],
+    "def:openexponent": [
+      "1",
+      "13",
+      "section*.70"
+    ],
+    "def:opensupport": [
+      "6",
+      "10",
+      "section*.61"
+    ],
+    "def:phasespace": [
+      "3",
+      "5",
+      "section*.36"
+    ],
+    "def:proofconst": [
+      "5",
+      "8",
+      "section*.55"
+    ],
+    "def:propagation": [
+      "3.1",
+      "4",
+      "section*.20"
+    ],
+    "def:quantization": [
+      "1",
+      "1",
+      "section*.6"
+    ],
+    "def:remainder": [
+      "4",
+      "7",
+      "section*.50"
+    ],
+    "def:resolvent": [
+      "2.1",
+      "3",
+      "section*.13"
+    ],
+    "def:rhoexp": [
+      "3",
+      "5",
+      "section*.29"
+    ],
+    "def:shiftedfreq": [
+      "2",
+      "3",
+      "section*.15"
+    ],
+    "def:sineintegral": [
+      "7",
+      "11",
+      "section*.69"
+    ],
+    "def:spatialcutoff": [
+      "5",
+      "9",
+      "section*.57"
+    ],
+    "def:spatialf": [
+      "5",
+      "9",
+      "section*.56"
+    ],
+    "def:subspace": [
+      "2",
+      "3",
+      "section*.11"
+    ],
+    "def:surface": [
+      "1",
+      "1",
+      "section*.1"
+    ],
+    "def:symbol": [
+      "1.1",
+      "2",
+      "section*.7"
+    ],
+    "def:symconst": [
+      "3",
+      "5",
+      "section*.30"
+    ],
+    "def:taylorterms": [
+      "4",
+      "7",
+      "section*.49"
+    ],
+    "def:timeinterval": [
+      "4",
+      "7",
+      "section*.45"
+    ],
+    "def:transform": [
+      "3",
+      "5",
+      "section*.35"
+    ],
+    "def:transport": [
+      "3",
+      "5",
+      "section*.27"
+    ],
+    "def:weight": [
+      "3",
+      "6",
+      "section*.37"
+    ],
+    "def:window": [
+      "1",
+      "1",
+      "section*.5"
+    ],
+    "sec:average": [
+      "2",
+      "3",
+      "section.2"
+    ],
+    "sec:consequences": [
+      "6",
+      "9",
+      "section.6"
+    ],
+    "sec:example": [
+      "7",
+      "10",
+      "section.7"
+    ],
+    "sec:interpolation": [
+      "4",
+      "6",
+      "section.4"
+    ],
+    "sec:introduction": [
+      "1",
+      "1",
+      "section.1"
+    ],
+    "sec:open": [
+      "9",
+      "13",
+      "section.9"
+    ],
+    "sec:positive": [
+      "3",
+      "4",
+      "section.3"
+    ],
+    "sec:proof": [
+      "5",
+      "8",
+      "section.5"
+    ]
+  },
+  "pdf": "79d172ad721fa953832dd9b8bdb9aa5f0815009cd990bf998f0ddded88ee0d05",
+  "review": {
+    "items": {
+      "70:C_c^\\infty": {
+        "reason": "Standard mathematical symbol, physical unit, derivative, dummy index, or scoped instance of a listed symbol, verified against the manuscript.",
+        "row": 0
+      },
+      "70:F^{(n)}": {
+        "reason": "Standard mathematical symbol, physical unit, derivative, dummy index, or scoped instance of a listed symbol, verified against the manuscript.",
+        "row": 0
+      },
+      "70:K^2": {
+        "reason": "Standard mathematical symbol, physical unit, derivative, dummy index, or scoped instance of a listed symbol, verified against the manuscript.",
+        "row": 0
+      },
+      "70:K_1^n": {
+        "reason": "Standard mathematical symbol, physical unit, derivative, dummy index, or scoped instance of a listed symbol, verified against the manuscript.",
+        "row": 0
+      },
+      "70:L^2": {
+        "reason": "Standard mathematical symbol, physical unit, derivative, dummy index, or scoped instance of a listed symbol, verified against the manuscript.",
+        "row": 0
+      },
+      "70:O": {
+        "reason": "Standard mathematical symbol, physical unit, derivative, dummy index, or scoped instance of a listed symbol, verified against the manuscript.",
+        "row": 0
+      },
+      "70:O_{L^2\\toL^2}": {
+        "reason": "Standard mathematical symbol, physical unit, derivative, dummy index, or scoped instance of a listed symbol, verified against the manuscript.",
+        "row": 0
+      },
+      "70:\\chi'": {
+        "reason": "Standard mathematical symbol, physical unit, derivative, dummy index, or scoped instance of a listed symbol, verified against the manuscript.",
+        "row": 0
+      },
+      "70:\\chi_j^2": {
+        "reason": "Standard mathematical symbol, physical unit, derivative, dummy index, or scoped instance of a listed symbol, verified against the manuscript.",
+        "row": 0
+      },
+      "70:\\lambda^{-1}": {
+        "reason": "Standard mathematical symbol, physical unit, derivative, dummy index, or scoped instance of a listed symbol, verified against the manuscript.",
+        "row": 0
+      },
+      "70:\\mathbbR": {
+        "reason": "Standard mathematical symbol, physical unit, derivative, dummy index, or scoped instance of a listed symbol, verified against the manuscript.",
+        "row": 0
+      },
+      "70:\\mathbbR^{2d}": {
+        "reason": "Standard mathematical symbol, physical unit, derivative, dummy index, or scoped instance of a listed symbol, verified against the manuscript.",
+        "row": 0
+      },
+      "70:\\mathbbZ": {
+        "reason": "Standard mathematical symbol, physical unit, derivative, dummy index, or scoped instance of a listed symbol, verified against the manuscript.",
+        "row": 0
+      },
+      "70:\\mathbf": {
+        "reason": "Standard mathematical symbol, physical unit, derivative, dummy index, or scoped instance of a listed symbol, verified against the manuscript.",
+        "row": 0
+      },
+      "70:\\operatorname{Op}_{h_j}": {
+        "reason": "Standard mathematical symbol, physical unit, derivative, dummy index, or scoped instance of a listed symbol, verified against the manuscript.",
+        "row": 0
+      },
+      "70:\\operatorname{Ran}": {
+        "reason": "Standard mathematical symbol, physical unit, derivative, dummy index, or scoped instance of a listed symbol, verified against the manuscript.",
+        "row": 0
+      },
+      "70:\\operatorname{supp}": {
+        "reason": "Standard mathematical symbol, physical unit, derivative, dummy index, or scoped instance of a listed symbol, verified against the manuscript.",
+        "row": 0
+      },
+      "70:\\pi": {
+        "reason": "Standard mathematical symbol, physical unit, derivative, dummy index, or scoped instance of a listed symbol, verified against the manuscript.",
+        "row": 0
+      },
+      "70:\\widehatz": {
+        "reason": "Standard mathematical symbol, physical unit, derivative, dummy index, or scoped instance of a listed symbol, verified against the manuscript.",
+        "row": 0
+      },
+      "70:\\xi": {
+        "reason": "Standard mathematical symbol, physical unit, derivative, dummy index, or scoped instance of a listed symbol, verified against the manuscript.",
+        "row": 0
+      },
+      "70:e": {
+        "reason": "Standard mathematical symbol, physical unit, derivative, dummy index, or scoped instance of a listed symbol, verified against the manuscript.",
+        "row": 0
+      },
+      "70:e^C": {
+        "reason": "Standard mathematical symbol, physical unit, derivative, dummy index, or scoped instance of a listed symbol, verified against the manuscript.",
+        "row": 0
+      },
+      "70:e^{-2C(1+D)}": {
+        "reason": "Standard mathematical symbol, physical unit, derivative, dummy index, or scoped instance of a listed symbol, verified against the manuscript.",
+        "row": 0
+      },
+      "70:e^{-C(1+D)}": {
+        "reason": "Standard mathematical symbol, physical unit, derivative, dummy index, or scoped instance of a listed symbol, verified against the manuscript.",
+        "row": 0
+      },
+      "70:e^{-C_1(1+D)}": {
+        "reason": "Standard mathematical symbol, physical unit, derivative, dummy index, or scoped instance of a listed symbol, verified against the manuscript.",
+        "row": 0
+      },
+      "70:e^{-C_1}": {
+        "reason": "Standard mathematical symbol, physical unit, derivative, dummy index, or scoped instance of a listed symbol, verified against the manuscript.",
+        "row": 0
+      },
+      "70:e^{-isHP/h}": {
+        "reason": "Standard mathematical symbol, physical unit, derivative, dummy index, or scoped instance of a listed symbol, verified against the manuscript.",
+        "row": 0
+      },
+      "70:e^{-itL}": {
+        "reason": "Standard mathematical symbol, physical unit, derivative, dummy index, or scoped instance of a listed symbol, verified against the manuscript.",
+        "row": 0
+      },
+      "70:e^{-|z|^2/h}": {
+        "reason": "Standard mathematical symbol, physical unit, derivative, dummy index, or scoped instance of a listed symbol, verified against the manuscript.",
+        "row": 0
+      },
+      "70:e^{C_1(1+D)}": {
+        "reason": "Standard mathematical symbol, physical unit, derivative, dummy index, or scoped instance of a listed symbol, verified against the manuscript.",
+        "row": 0
+      },
+      "70:e^{C_1}": {
+        "reason": "Standard mathematical symbol, physical unit, derivative, dummy index, or scoped instance of a listed symbol, verified against the manuscript.",
+        "row": 0
+      },
+      "70:e^{ikx}": {
+        "reason": "Standard mathematical symbol, physical unit, derivative, dummy index, or scoped instance of a listed symbol, verified against the manuscript.",
+        "row": 0
+      },
+      "70:e^{isH\\lambda}": {
+        "reason": "Standard mathematical symbol, physical unit, derivative, dummy index, or scoped instance of a listed symbol, verified against the manuscript.",
+        "row": 0
+      },
+      "70:e^{itx}": {
+        "reason": "Standard mathematical symbol, physical unit, derivative, dummy index, or scoped instance of a listed symbol, verified against the manuscript.",
+        "row": 0
+      },
+      "70:e^{ix}": {
+        "reason": "Standard mathematical symbol, physical unit, derivative, dummy index, or scoped instance of a listed symbol, verified against the manuscript.",
+        "row": 0
+      },
+      "70:e^{iyL}": {
+        "reason": "Standard mathematical symbol, physical unit, derivative, dummy index, or scoped instance of a listed symbol, verified against the manuscript.",
+        "row": 0
+      },
+      "70:e^{iy}": {
+        "reason": "Standard mathematical symbol, physical unit, derivative, dummy index, or scoped instance of a listed symbol, verified against the manuscript.",
+        "row": 0
+      },
+      "70:g^2": {
+        "reason": "Standard mathematical symbol, physical unit, derivative, dummy index, or scoped instance of a listed symbol, verified against the manuscript.",
+        "row": 0
+      },
+      "70:h^2": {
+        "reason": "Standard mathematical symbol, physical unit, derivative, dummy index, or scoped instance of a listed symbol, verified against the manuscript.",
+        "row": 0
+      },
+      "70:h^\\tau": {
+        "reason": "Standard mathematical symbol, physical unit, derivative, dummy index, or scoped instance of a listed symbol, verified against the manuscript.",
+        "row": 0
+      },
+      "70:h^{1-2\\rho}": {
+        "reason": "Standard mathematical symbol, physical unit, derivative, dummy index, or scoped instance of a listed symbol, verified against the manuscript.",
+        "row": 0
+      },
+      "70:i": {
+        "reason": "Standard mathematical symbol, physical unit, derivative, dummy index, or scoped instance of a listed symbol, verified against the manuscript.",
+        "row": 0
+      },
+      "70:j": {
+        "reason": "Standard mathematical symbol, physical unit, derivative, dummy index, or scoped instance of a listed symbol, verified against the manuscript.",
+        "row": 0
+      },
+      "70:j^2": {
+        "reason": "Standard mathematical symbol, physical unit, derivative, dummy index, or scoped instance of a listed symbol, verified against the manuscript.",
+        "row": 0
+      },
+      "70:k_x^2": {
+        "reason": "Standard mathematical symbol, physical unit, derivative, dummy index, or scoped instance of a listed symbol, verified against the manuscript.",
+        "row": 0
+      },
+      "70:s": {
+        "reason": "Standard mathematical symbol, physical unit, derivative, dummy index, or scoped instance of a listed symbol, verified against the manuscript.",
+        "row": 0
+      },
+      "70:target-row-39@def:gaussianaverage": {
+        "reason": "The symbol group is defined at or immediately following the linked statement/passage; verified directly against LaTeX source and compiled PDF.",
+        "row": 39
+      },
+      "70:target-row-4@def:frequency": {
+        "reason": "The symbol group is defined at or immediately following the linked statement/passage; verified directly against LaTeX source and compiled PDF.",
+        "row": 4
+      },
+      "70:target-row-55@def:proofconst": {
+        "reason": "The symbol group is defined at or immediately following the linked statement/passage; verified directly against LaTeX source and compiled PDF.",
+        "row": 55
+      },
+      "70:target-row-5@def:window": {
+        "reason": "The symbol group is defined at or immediately following the linked statement/passage; verified directly against LaTeX source and compiled PDF.",
+        "row": 5
+      },
+      "70:u": {
+        "reason": "Standard mathematical symbol, physical unit, derivative, dummy index, or scoped instance of a listed symbol, verified against the manuscript.",
+        "row": 0
+      },
+      "70:v": {
+        "reason": "Standard mathematical symbol, physical unit, derivative, dummy index, or scoped instance of a listed symbol, verified against the manuscript.",
+        "row": 0
+      },
+      "70:x": {
+        "reason": "Standard mathematical symbol, physical unit, derivative, dummy index, or scoped instance of a listed symbol, verified against the manuscript.",
+        "row": 0
+      },
+      "70:y": {
+        "reason": "Standard mathematical symbol, physical unit, derivative, dummy index, or scoped instance of a listed symbol, verified against the manuscript.",
+        "row": 0
+      },
+      "70:y'": {
+        "reason": "Standard mathematical symbol, physical unit, derivative, dummy index, or scoped instance of a listed symbol, verified against the manuscript.",
+        "row": 0
+      }
+    },
+    "source": "23bbec483645247d6615a22c209547c594fec467fffe38b4f656ab2ae5c0c0cf"
+  },
+  "source": "23bbec483645247d6615a22c209547c594fec467fffe38b4f656ab2ae5c0c0cf",
+  "version": "1.0"
+}
